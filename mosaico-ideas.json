@@ -1,0 +1,46 @@
+{
+  "schema": "mosaico-ideas/project-release/1",
+  "project": {
+    "title": "Fish Farm",
+    "content_type": "software",
+    "category_id": 26,
+    "tags": [
+      "game",
+      "pixel",
+      "fish",
+      "esp32s31",
+      "mosaico"
+    ],
+    "external_links": [
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Tianbowen/ESP-Mosaico-Fish-Farming-Game",
+        "platform": "github"
+      }
+    ]
+  },
+  "firmware": "build/fish_farm-system-update.irisfw",
+  "website": {
+    "readme": "website/README.md",
+    "covers": [
+      "website/cover.png"
+    ]
+  },
+  "device": {
+    "default_locale": "zh-CN",
+    "presentations": {
+      "zh-CN": {
+        "name": "像素养鱼场",
+        "description": "倾斜或拖动屏幕控制小丑鱼，吃掉小鱼和落下的鱼食来累计分数。",
+        "font": "assets/font.ttf",
+        "icon": "assets/icon.png"
+      },
+      "en": {
+        "name": "Fish Farm",
+        "description": "Tilt or drag to steer a pixel clownfish, eat smaller fish and falling food, and build your score.",
+        "font": "assets/font.ttf",
+        "icon": "assets/icon.png"
+      }
+    }
+  }
+}

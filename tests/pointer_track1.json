@@ -1,0 +1,6 @@
+{
+  "events": [
+    { "frame": 5, "type": "pointer", "track_id": 1, "x": 100, "y": 300, "pressed": true },
+    { "frame": 55, "type": "pointer", "track_id": 1, "x": 100, "y": 300, "pressed": false }
+  ]
+}
